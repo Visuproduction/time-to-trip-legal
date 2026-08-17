@@ -1,0 +1,108 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Time To Trip — Documents légaux</title>
+<style>
+  :root {
+    --bg: #F7F6F2;
+    --text: #1C1C1E;
+    --text-secondary: #5B5B60;
+    --accent: #007FFD;
+    --card: #FFFFFF;
+    --border: #E4E2DA;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14161B;
+      --text: #F2F2F2;
+      --text-secondary: #A6A6AC;
+      --accent: #3D9BFF;
+      --card: #1D2027;
+      --border: #2A2D35;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+    min-height: 100vh;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+  }
+  main {
+    max-width: 420px;
+    width: 100%;
+    margin: 0 auto;
+    padding: 24px;
+    text-align: center;
+  }
+  .badge {
+    width: 72px;
+    height: 72px;
+    border-radius: 18px;
+    background: var(--accent);
+    margin: 0 auto 20px;
+    display: flex;
+    align-items: center;
+    justify-content: center;
+    font-size: 32px;
+    box-shadow: 0 8px 24px color-mix(in srgb, var(--accent) 35%, transparent);
+  }
+  h1 {
+    font-size: 24px;
+    font-weight: 800;
+    margin: 0 0 6px;
+  }
+  p.tagline {
+    color: var(--text-secondary);
+    font-size: 15px;
+    margin: 0 0 32px;
+  }
+  nav {
+    display: flex;
+    flex-direction: column;
+    gap: 12px;
+  }
+  nav a {
+    display: flex;
+    align-items: center;
+    justify-content: space-between;
+    padding: 16px 20px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 14px;
+    color: var(--text);
+    text-decoration: none;
+    font-weight: 600;
+    font-size: 15px;
+    transition: border-color 0.15s ease;
+  }
+  nav a:hover { border-color: var(--accent); }
+  nav a .arrow { color: var(--text-secondary); }
+  footer {
+    margin-top: 32px;
+    color: var(--text-secondary);
+    font-size: 13px;
+  }
+  footer a { color: var(--text-secondary); }
+</style>
+</head>
+<body>
+<main>
+  <div class="badge">🧭</div>
+  <h1>Time To Trip</h1>
+  <p class="tagline">Documents légaux</p>
+  <nav>
+    <a href="privacy-policy.html">Politique de confidentialité <span class="arrow">→</span></a>
+    <a href="terms-of-service.html">Conditions d'utilisation <span class="arrow">→</span></a>
+  </nav>
+  <footer>Visu Production — <a href="mailto:contact@visuproduction.fr">contact@visuproduction.fr</a></footer>
+</main>
+</body>
+</html>

@@ -1,0 +1,188 @@
+<!DOCTYPE html>
+<html lang="fr">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1">
+<title>Politique de confidentialité — Time To Trip</title>
+<style>
+  :root {
+    --bg: #F7F6F2;
+    --text: #1C1C1E;
+    --text-secondary: #5B5B60;
+    --accent: #007FFD;
+    --card: #FFFFFF;
+    --border: #E4E2DA;
+  }
+  @media (prefers-color-scheme: dark) {
+    :root {
+      --bg: #14161B;
+      --text: #F2F2F2;
+      --text-secondary: #A6A6AC;
+      --accent: #3D9BFF;
+      --card: #1D2027;
+      --border: #2A2D35;
+    }
+  }
+  * { box-sizing: border-box; }
+  body {
+    margin: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "SF Pro Text", "Segoe UI", Roboto, sans-serif;
+    line-height: 1.6;
+  }
+  main {
+    max-width: 700px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+  .eyebrow {
+    display: inline-block;
+    font-size: 13px;
+    font-weight: 700;
+    letter-spacing: 1.4px;
+    text-transform: uppercase;
+    color: var(--accent);
+    margin-bottom: 8px;
+  }
+  h1 {
+    font-size: 28px;
+    font-weight: 800;
+    margin: 0 0 8px;
+  }
+  .dates {
+    color: var(--text-secondary);
+    font-size: 14px;
+    margin-bottom: 32px;
+  }
+  .dates strong { color: var(--text); }
+  h2 {
+    font-size: 19px;
+    font-weight: 700;
+    margin: 40px 0 12px;
+    padding-top: 4px;
+    border-top: 1px solid var(--border);
+    padding-top: 24px;
+  }
+  h2:first-of-type { border-top: none; padding-top: 0; }
+  p { margin: 0 0 14px; }
+  ul { margin: 0 0 14px; padding-left: 22px; }
+  li { margin-bottom: 6px; }
+  a { color: var(--accent); text-decoration: none; }
+  a:hover { text-decoration: underline; }
+  table {
+    width: 100%;
+    border-collapse: collapse;
+    margin: 16px 0;
+    font-size: 14px;
+    background: var(--card);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    overflow: hidden;
+  }
+  th, td {
+    text-align: left;
+    padding: 10px 14px;
+    border-bottom: 1px solid var(--border);
+  }
+  th {
+    color: var(--text-secondary);
+    font-size: 12px;
+    text-transform: uppercase;
+    letter-spacing: 0.6px;
+  }
+  tr:last-child td { border-bottom: none; }
+  .intro {
+    color: var(--text-secondary);
+  }
+  .back {
+    display: inline-block;
+    margin-bottom: 24px;
+    font-size: 14px;
+    color: var(--text-secondary);
+  }
+  footer {
+    margin-top: 48px;
+    padding-top: 24px;
+    border-top: 1px solid var(--border);
+    color: var(--text-secondary);
+    font-size: 14px;
+  }
+</style>
+</head>
+<body>
+<main>
+  <a class="back" href="index.html">← Time To Trip</a>
+  <span class="eyebrow">Time To Trip</span>
+  <h1>Politique de confidentialité</h1>
+  <div class="dates"><strong>Date d'effet :</strong> 11 août 2026 &nbsp;·&nbsp; <strong>Dernière mise à jour :</strong> 17 août 2026</div>
+
+  <p class="intro">Visu Production (« nous ») propose l'application Time To Trip (« l'app »). Cette politique de confidentialité explique quelles informations l'app traite, et surtout celles qu'elle <strong>ne</strong> collecte <strong>pas</strong>.</p>
+  <p class="intro">En utilisant Time To Trip, vous acceptez les pratiques décrites ci-dessous.</p>
+
+  <h2>1. Ce que nous ne collectons pas</h2>
+  <p>Time To Trip est conçue pour fonctionner <strong>entièrement sur votre appareil</strong> :</p>
+  <ul>
+    <li>Pas de création de compte, pas d'identifiant, pas d'adresse e-mail demandée.</li>
+    <li>Pas de suivi publicitaire, pas d'identifiant publicitaire (IDFA), pas de profilage.</li>
+    <li>Pas d'outil d'analyse d'usage (analytics), pas de mesure d'audience.</li>
+    <li>Pas de collecte de localisation (l'app n'utilise jamais le GPS).</li>
+    <li>Aucune donnée personnelle n'est envoyée à nos serveurs — nous n'exploitons d'ailleurs aucun serveur propre. La seule requête réseau de l'app est décrite à la section 5 (convertisseur de devises), et ne contient aucune information vous concernant.</li>
+  </ul>
+
+  <h2>2. Ce qui est stocké, et où</h2>
+  <p>Toutes les données créées dans l'app restent <strong>localement sur votre appareil</strong>, dans un espace de stockage partagé entre l'app et son widget (mécanisme <code>App Group</code> d'Apple, qui ne quitte jamais votre iPhone) :</p>
+  <ul>
+    <li><strong>Vos comptes à rebours</strong> : titre, date, emoji, couleur, destination choisie.</li>
+    <li><strong>Photo de fond (optionnelle)</strong> : si vous choisissez une photo depuis votre pellicule pour personnaliser un compte à rebours, l'image est copiée dans cet espace de stockage local. Elle n'est jamais transmise où que ce soit. L'accès à vos photos n'est demandé qu'au moment où vous choisissez explicitement d'en ajouter une, et uniquement pour la photo que vous sélectionnez (Apple ne nous donne pas accès au reste de votre photothèque).</li>
+    <li><strong>Série de jours consultés (« streak »)</strong> et statut de déblocage Pro : stockés localement (<code>UserDefaults</code>) pour que l'app se souvienne de votre progression et de votre achat sans avoir besoin de compte.</li>
+  </ul>
+  <p>Si vous supprimez l'app, toutes ces données sont supprimées avec elle.</p>
+
+  <h2>3. Notifications</h2>
+  <p>Time To Trip peut vous envoyer des notifications locales (rappel de départ, mot du jour) si vous l'autorisez. Ces notifications sont <strong>programmées et générées directement sur votre appareil</strong> — aucun serveur ne les déclenche, aucune donnée n'est envoyée à un service tiers pour cela. Vous pouvez désactiver les notifications à tout moment depuis les Réglages iOS.</p>
+
+  <h2>4. Achat intégré et RevenueCat</h2>
+  <p>Time To Trip propose un déblocage payant unique (« Pro ») via les achats intégrés d'Apple (App Store / StoreKit). Pour gérer et valider cet achat, nous utilisons <strong>RevenueCat</strong>, un prestataire tiers spécialisé dans la gestion des achats in-app.</p>
+  <p>Lors d'un achat ou d'une restauration d'achat, RevenueCat reçoit :</p>
+  <ul>
+    <li>Un identifiant anonyme généré pour votre installation de l'app (pas votre identité Apple, ni votre nom, ni votre e-mail).</li>
+    <li>Les informations de transaction nécessaires pour vérifier que l'achat est valide (fournies par Apple).</li>
+  </ul>
+  <p>Ces informations servent uniquement à débloquer la fonctionnalité Pro sur votre appareil et à permettre la restauration d'achat si vous changez de téléphone. RevenueCat n'a pas accès à vos comptes à rebours, vos photos, ni à aucun autre contenu de l'app.</p>
+  <p>Le paiement lui-même est intégralement traité par Apple ; nous n'avons jamais accès à vos informations de carte bancaire.</p>
+  <table>
+    <tr><th>Service</th><th>Rôle</th><th>Politique de confidentialité</th></tr>
+    <tr><td>RevenueCat</td><td>Validation et gestion de l'achat « Pro »</td><td><a href="https://www.revenuecat.com/privacy/">revenuecat.com/privacy</a></td></tr>
+    <tr><td>Apple (App Store / StoreKit)</td><td>Traitement du paiement</td><td><a href="https://www.apple.com/legal/privacy/">apple.com/legal/privacy</a></td></tr>
+  </table>
+
+  <h2>5. Convertisseur de devises</h2>
+  <p>La fiche pratique de destination propose un convertisseur de devises. Pour afficher un taux de change à jour, l'app effectue une requête vers un service public de taux de change, hébergé sur le CDN <strong>jsDelivr</strong>, sans passer par nos serveurs.</p>
+  <p>Cette requête contient uniquement les codes des deux devises à convertir (par exemple « EUR » et « JPY ») — aucune information vous identifiant, votre position, ou le contenu de vos comptes à rebours n'est transmise. Le taux reçu est mis en cache sur votre appareil pendant 24 heures pour limiter le nombre de requêtes.</p>
+  <table>
+    <tr><th>Service</th><th>Rôle</th><th>Politique de confidentialité</th></tr>
+    <tr><td>jsDelivr (CDN)</td><td>Diffusion des taux de change publics</td><td><a href="https://www.jsdelivr.com/privacy-policy-jsdelivr-net">jsdelivr.com/privacy-policy-jsdelivr-net</a></td></tr>
+  </table>
+
+  <h2>6. Partage des données</h2>
+  <p>Nous ne vendons, ne louons et ne partageons vos données avec personne, en dehors du strict nécessaire décrit aux sections 4 et 5 (RevenueCat pour l'achat intégré, jsDelivr pour les taux de change — dans les deux cas, aucune donnée ne permettant de vous identifier n'est transmise).</p>
+
+  <h2>7. Vos droits</h2>
+  <p>Comme l'app ne collecte et ne conserve aucune donnée personnelle identifiable sur nos serveurs (nous n'en avons pas), il n'y a rien à demander en accès, correction ou suppression de notre côté au-delà de ce que RevenueCat détient pour la gestion de votre achat — vous pouvez les contacter directement via leur politique de confidentialité ci-dessus.</p>
+  <p>Si vous résidez dans l'Union européenne, vous bénéficiez des droits garantis par le RGPD (accès, rectification, effacement, portabilité, opposition). Si vous résidez en Californie, vous bénéficiez des droits garantis par le CCPA (droit de savoir, de suppression, de non-discrimination). Aucune donnée personnelle n'étant collectée par nos soins, l'exercice de ces droits concerne uniquement les données détenues par Apple et RevenueCat pour le traitement de votre achat.</p>
+  <p>Pour toute question, vous pouvez nous contacter : <a href="mailto:contact@visuproduction.fr">contact@visuproduction.fr</a>.</p>
+
+  <h2>8. Confidentialité des mineurs</h2>
+  <p>Time To Trip ne s'adresse pas spécifiquement aux enfants de moins de 13 ans et ne collecte, comme indiqué ci-dessus, aucune information personnelle identifiable.</p>
+
+  <h2>9. Modifications de cette politique</h2>
+  <p>Nous pouvons mettre à jour cette politique si les pratiques de l'app évoluent (par exemple si nous ajoutons un nouveau service tiers). La date de « dernière mise à jour » en haut de cette page reflète la version en vigueur.</p>
+
+  <h2>10. Contact</h2>
+  <p><strong>Visu Production</strong><br>E-mail : <a href="mailto:contact@visuproduction.fr">contact@visuproduction.fr</a></p>
+
+  <footer>Visu Production — Time To Trip</footer>
+</main>
+</body>
+</html>
